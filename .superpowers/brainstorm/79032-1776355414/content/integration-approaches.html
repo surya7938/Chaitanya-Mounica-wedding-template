@@ -1,0 +1,31 @@
+<h2>How should the 3D models appear?</h2>
+<p class="subtitle">Your website has beautiful 2D petal/leaf animations. Let's decide how to layer in the GLB models.</p>
+
+<div class="options">
+  <div class="option" data-choice="overlay-foreground" onclick="toggleSelect(this)">
+    <div class="letter">A</div>
+    <div class="content">
+      <h3>Subtle Overlay (Foreground)</h3>
+      <p>3D flowers/leaves float on top, larger and closer to viewer. Integrated with existing petal system for cohesive motion.</p>
+      <p style="font-size: 0.9em; color: #666; margin-top: 8px;">✓ More prominent, creates depth | ✗ May compete with content</p>
+    </div>
+  </div>
+
+  <div class="option" data-choice="background-layer" onclick="toggleSelect(this)">
+    <div class="letter">B</div>
+    <div class="content">
+      <h3>Deep Background</h3>
+      <p>3D models in a fixed or slow-moving background layer far behind content. Creates atmosphere without distraction.</p>
+      <p style="font-size: 0.9em; color: #666; margin-top: 8px;">✓ Won't interfere with content | ✗ Less interactive feel</p>
+    </div>
+  </div>
+
+  <div class="option" data-choice="parallax-depth" onclick="toggleSelect(this)">
+    <div class="letter">C</div>
+    <div class="content">
+      <h3>Parallax with Depth Zones</h3>
+      <p>Multiple depth layers: far background (slow), mid-ground (3D models), foreground (existing petals). Creates rich 3D space.</p>
+      <p style="font-size: 0.9em; color: #666; margin-top: 8px;">✓ Most immersive | ✗ More complex to implement</p>
+    </div>
+  </div>
+</div>
